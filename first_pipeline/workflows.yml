@@ -1,14 +1,12 @@
 trigger:
-- master
+- main
 
 pool:
   vmImage: ubuntu-latest
-  
 
 stages:
-  - stage: A
-    jobs:
-     - job: Ajob
-       steps:
-        - script: echo "Ascript"
-
+- stage: A
+  jobs:
+  - job: Ajob
+    steps:
+    - script: echo "Pipeline is running"
